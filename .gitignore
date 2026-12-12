@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pyrefly_cache/
+.idea/
+reports/ci-report.md
